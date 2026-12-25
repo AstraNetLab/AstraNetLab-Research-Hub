@@ -1,31 +1,47 @@
 # AstraNet Research Hub
 
-AstraNet Research Hub 是共同整理和分享科研资料的知识库，关注网络、计算与人工智能等研究方向。
+**把每一次阅读，变成下一次研究的起点。**
 
-## 研究方向
+这里是面向网络、计算与人工智能的共享知识库。我们把读过的文献按研究方向整理：先看方向列表，把握论文全貌；再进入单篇笔记，了解问题、方法与实验。
 
-- [智能体网络](directions/agentic-networking/README.md)
-- [KVCache与大模型推理](directions/kvcache-inference/README.md)
-- [计算感知网络](directions/computing-aware-networking/README.md)
+## 探索研究方向
 
-进入方向页面查看论文列表、发表信息和一句话介绍；点击标题阅读详细笔记。
+| 方向 | 关注内容 |
+| --- | --- |
+| [智能体网络](directions/agentic-networking/README.md) | 智能体的连接、发现、通信与协作 |
+| [KVCache与大模型推理](directions/kvcache-inference/README.md) | KVCache管理、复用、存储、传输与推理系统 |
+| [计算感知网络](directions/computing-aware-networking/README.md) | 计算与网络状态感知、服务访问与协同调度 |
 
-## 贡献论文或建议新方向
+进入方向页面，先浏览论文、发表来源和一句话介绍；对感兴趣的工作，点击标题进入笔记与原文。方向会随着组内研究持续扩展。
 
-1. 把论文PDF或链接交给ChatGPT、Codex学习，确定希望公开显示的署名（姓名、昵称或匿名）。
-2. 在同一对话中告诉AI：
+## 用知识库开展研究
 
-> 请将这次学习的论文提交到 https://github.com/AstraNetLab/AstraNetLab-Research-Hub 。请阅读仓库的 AGENTS.md，按贡献申请规范检查内容并尽可能代我创建 Pull Request。我的署名是：____。不能自动提交时，请提供可直接提交的申请内容。
+知识库既是组内阅读记录，也可以作为学习与讨论的起点。将仓库地址和你的问题交给能读取仓库的ChatGPT或Codex；如果工具无法访问，请提供相应列表和笔记。
 
-3. 核对AI整理的关键内容。维护者会定期查看申请，审核后更新方向列表和论文笔记。
+**初识一个方向**：先浏览方向列表，再让AI结合已有笔记整理研究脉络。
 
-一次申请可以包含多篇论文，也可以建议新增研究方向。具体见[贡献指南](docs/contributing.md)。AI是否能自动提交取决于其GitHub连接和权限；不能创建PR时，可通过指南中的Issue备选方式提交。
+> 请读取本仓库的研究方向导航和KVCache方向列表，结合已收录笔记，为我梳理研究问题、代表性工作和推荐阅读顺序，并附笔记链接；哪些方面尚未收录也请指出。
+
+**准备组会或相关工作**：让AI围绕你的问题比较已有文献，并回到原文核对。
+
+> 请基于仓库中与KVCache复用相关的论文，比较各自解决的问题、核心方法、实验场景和局限，给出笔记及原文链接。无法从笔记确认的信息标记待核实。
+
+**寻找研究切入点**：先说明自己的场景和约束，让AI从已有工作出发提出可讨论的问题。
+
+> 我的研究场景是【填写场景】，关注【填写问题】。请结合本仓库已有文献，归纳已有方法与我的场景之间值得进一步核实的差异，提出若干研究问题，并区分论文事实和你的推测。
+
+知识库反映组内已整理的材料，并不代表领域的全部工作；具体结论、最新进展和研究空白仍需查看原文并补充检索。
+
+## 加入共建
+
+把论文PDF或链接交给ChatGPT、Codex学习，随后在同一对话中发送：
+
+> 请将这次学习的论文提交到 https://github.com/AstraNetLab/AstraNetLab-Research-Hub 。请阅读仓库的 AGENTS.md，按贡献申请规范整理并尽可能代我创建 Pull Request。我的署名是：____。不能自动提交时，请提供可直接提交的申请内容。
+
+核对AI整理的内容后，等待维护者审核和入库。一次申请可包含多篇论文或新增方向建议。完整步骤与权限说明见[贡献指南](docs/contributing.md)；AI无法创建PR时，可通过指南中的Issue备选方式提交。
 
 ## 项目文件
 
-- [研究方向及扩展方法](directions/README.md)
-- [论文笔记模板](templates/paper.md)
-- [AI维护规则](AGENTS.md)
-- [贡献指南](docs/contributing.md)
+[研究方向及扩展方法](directions/README.md) · [论文笔记模板](templates/paper.md) · [AI维护规则](AGENTS.md) · [贡献指南](docs/contributing.md)
 
 请勿公开上传未经授权的论文全文、未公开的研究方案或敏感数据。
