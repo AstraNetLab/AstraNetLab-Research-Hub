@@ -7,7 +7,7 @@
 - **代码**：[LMCache](https://github.com/LMCache/LMCache)
 - **研究方向**：KVCache与大模型推理
 - **阅读范围**：论文全文，arXiv v2，2025年12月5日
-- **文献贡献者**：张贺尧
+- **文献贡献者**：heyao
 - **整理方式**：AI辅助整理，尚待人工复核
 
 ## 快速了解
