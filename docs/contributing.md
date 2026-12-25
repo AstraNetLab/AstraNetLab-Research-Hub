@@ -2,6 +2,18 @@
 
 与ChatGPT或Codex学习论文后，告诉AI你希望把内容提交到本知识库。一个申请可以包含一篇或多篇论文，也可以建议新建研究方向。
 
+## 一图看懂贡献流程
+
+```mermaid
+flowchart TD
+    A["和AI学习论文"] --> B["告诉AI提交知识库申请"]
+    B --> C{"AI能否创建PR？"}
+    C -->|"可以"| D["AI提交PR并返回链接"]
+    C -->|"不能"| E["复制申请到Issue"]
+    D --> F["维护者审核并入库"]
+    E --> F
+```
+
 ## 三步提交
 
 1. 把论文PDF或公开链接交给AI，像平时一样学习；告诉AI你希望公开显示的贡献者署名（姓名、昵称或“匿名”）。
@@ -16,6 +28,13 @@
 **权限说明：** PR必须有包含申请内容的分支。支持GitHub写入的AI可在权限允许时创建分支（无原仓库写权限时可能需要Fork），提交一份申请文件并创建PR；这些操作由AI尽量代办，不需要同学手工维护方向表或论文笔记。ChatGPT、Codex的能力取决于当前环境、账号连接和授权，并非所有对话都能操作GitHub。AI应真实报告是否提交成功，并提供PR链接。
 
 **无法自动创建PR时：** 让AI输出完整申请内容，再通过[新建Issue](https://github.com/AstraNetLab/AstraNetLab-Research-Hub/issues/new)粘贴提交，供维护者处理；也可以将申请内容交给维护者，由维护者协助创建PR。Issue是无分支权限时的备选入口，不会自动变成PR。
+
+### 手动提交Issue：AI无法创建PR时
+
+1. 让AI输出申请标题和正文；核对论文链接、内容和公开署名。
+2. 打开[新建Issue](https://github.com/AstraNetLab/AstraNetLab-Research-Hub/issues/new)，如有提示先登录GitHub。若出现模板选择页，选择普通Issue。
+3. 将AI提供的标题和正文分别粘贴到标题框与正文框；检查没有未公开内容。
+4. 点击页面上的 **Submit new issue** 或 **Create**。提交后保存页面链接，等待维护者处理。Issue是备选入口，不会自动变成PR。
 
 ## 申请包含什么
 
