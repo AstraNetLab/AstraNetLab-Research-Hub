@@ -1,6 +1,6 @@
 # AstraNet Research Hub
 
-![星际读书小队：一起探索研究](docs/images/research-hub-cover.png)
+![知识、研究与网络互联的抽象封面](docs/images/research-hub-abstract.png)
 
 **把每一次阅读，变成下一次研究的起点。**
 
