@@ -1,41 +1,48 @@
-# 组内科研文献知识库
+# AstraNet Research Hub
 
-本项目汇总组内阅读的研究资料，初期关注智能体网络、KVCache与大模型推理、计算感知网络等方向，后续可按需扩展。当前仓库名称暂沿用创建时的名称。
+AstraNet Research Hub 是共同整理和分享科研资料的知识库，关注网络、计算与人工智能等研究方向。
 
-## 浏览文献
+## 研究方向
 
-打开[文献总览表](papers/README.md)，查看各方向论文的标题、年份、发表来源和一句话介绍。点击标题可进入单篇笔记，查看原文链接和具体内容。也可以通过[研究方向导航](directions/README.md)进入方向目录。当前尚未收录论文。
+- [智能体网络](directions/agentic-networking/README.md)
+- [KVCache与大模型推理](directions/kvcache-inference/README.md)
+- [计算感知网络](directions/computing-aware-networking/README.md)
 
-## 如何添加论文
+进入方向页面，可查看该方向的论文列表、发表信息和一句话介绍。点击论文标题进入笔记，先阅读快速概览，再按需了解详细设计和实验。
 
-每篇论文对应总表中的一行和一份独立笔记。只有摘要时，建立笔记并标明阅读范围，未知内容标为待补充，获取全文后继续完善。
+## 添加论文
 
-1. 找到论文PDF或公开链接，在[文献总览表](papers/README.md)中搜索标题、DOI或arXiv编号，检查是否已有记录。
-2. 在项目首页点击 Fork 建立自己的副本。后续每次贡献前，在自己的Fork首页使用 Sync fork 同步上游更新，并检查冲突。
-3. 将论文和仓库地址提供给ChatGPT或Codex，让AI读取 [AGENTS.md](AGENTS.md)、[方向导航](directions/README.md)、[总表](papers/README.md)和[论文模板](templates/paper.md)。工具无法访问仓库时，可复制或上传相关文件内容。
-4. 使用下方提示词整理并人工核对标题、发表信息、链接及主要结论。只访问到摘要时，不写未经核实的细节。
+每篇论文对应一份笔记，并在相关方向的论文列表中添加入口。跨方向论文可以链接同一份笔记。
 
-> 请阅读仓库的AGENTS.md、方向导航、文献总览表和论文模板。阅读我提供的论文，先全库查重，再按规范生成或更新单篇笔记和总表中的一行。论文标题链接到笔记，笔记保留原文链接。请说明阅读范围、无法核实的信息及修改内容。先不要提交或推送。
+1. 找到论文PDF或链接，在仓库内搜索标题、DOI或arXiv编号，检查是否已有记录。
+2. 在本项目首页点击 Fork 创建副本。后续贡献前，在自己的Fork首页使用 Sync fork 同步上游更新，并检查冲突。
+3. 将论文和仓库地址提供给ChatGPT或Codex，让AI读取 [AGENTS.md](AGENTS.md)、[研究方向](directions/README.md)、相关论文列表及[论文模板](templates/paper.md)。工具无法访问时，可复制或上传相关内容。
+4. 使用下方提示词整理，人工核对论文标题、发表信息、链接和关键结论。只有摘要时应标明阅读范围，无法核实的内容标记待补充。
 
-**ChatGPT对话整理后手动提交**
+> 请阅读仓库的AGENTS.md、研究方向、相关论文列表和论文模板。阅读我提供的论文，先在全库查重，再生成或更新单篇笔记和相关方向论文列表。笔记先给出快速了解，再介绍具体设计和实验，注明原文链接、阅读范围和无法核实的信息。完成后列出修改，先不要提交或推送。
 
-1. 在Fork首页点击 Add file → Create new file，输入 papers/notes/年份-简称.md，粘贴论文笔记并点击 Commit changes 保存。
-2. 打开Fork中的 papers/README.md，点击铅笔图标，在总表添加一行。标题使用 `[论文标题](notes/年份-简称.md)` 的Markdown链接格式，填写其他列并保存。总表中的链接写在方括号和圆括号内，文件名应与笔记一致。
-3. 返回Fork首页，点击 Contribute → Open pull request，确认目标是本仓库main，填写说明并创建PR。维护者合并后，其他人才能在本项目看到更新。
+**使用ChatGPT对话整理后手动提交**
+
+1. 在自己的Fork首页点击 Add file → Create new file，输入 papers/notes/年份-简称.md，粘贴笔记并点击 Commit changes 保存。
+2. 打开相关方向目录下的README.md，点击铅笔图标，在论文列表中增加一行，填写标题、年份、发表来源和一句话介绍。标题链接到笔记，链接格式请参考下方示例。保存修改。
+3. 返回Fork首页，点击 Contribute → Open pull request，确认目标是本仓库的main分支，填写说明并创建PR。维护者合并后，内容会出现在本项目中。
+
+方向列表中的论文标题链接示例：
+
+`[论文标题](../../papers/notes/年份-简称.md)`
 
 **使用Codex协助修改**
 
-在Codex可访问的环境中打开自己的Fork或本地副本，将论文交给Codex，按提示词整理。核对改动后提交并推送自己的分支，在GitHub创建指向本仓库main的PR。也可使用GitHub Desktop提交和推送。不同工具环境的文件和GitHub权限可能不同。
+在Codex可访问的环境中打开自己的Fork或本地副本，提供论文并使用上述提示词。核对修改后提交并推送自己的分支，在GitHub创建指向本仓库main的PR。也可使用GitHub Desktop提交和推送。工具对文件和GitHub的访问取决于当前环境的权限。
 
-## 扩展研究方向
+## 扩展方向
 
-需要建立新方向时，按[研究方向导航中的步骤](directions/README.md)填写范围、创建目录并更新导航。现有目录可以作为参考，交叉论文保留一份笔记，避免重复维护。
+按[研究方向导航](directions/README.md)中的步骤创建方向目录、论文列表并更新导航。
 
-## 仓库文件
+## 项目文件
 
-- [方向导航及扩展方法](directions/README.md)
-- [文献总览表](papers/README.md)
+- [研究方向与扩展方法](directions/README.md)
 - [论文笔记模板](templates/paper.md)
 - [AI维护规则](AGENTS.md)
 
-若操作遇到困难，可在[Issues](../../issues)提交论文标题、链接和说明，请维护者协助。本仓库公开可见，请勿上传没有再分发授权的全文、未公开方案或敏感数据。
+遇到问题可通过[Issues](../../issues)联系维护者。请勿上传未经授权的论文全文、未公开的研究方案或敏感数据。
